@@ -1,0 +1,14 @@
+/* Tombol Simpan dan Simpan Perubahan */
+.tombol-simpan {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+    transition: all 0.2s ease;
+}
+
+/* Efek ketika kursor diarahkan */
+.tombol-simpan:hover {
+    background-color: #a3cfbb;
+    color: #0f5132;
+    border-color: #75b798;
+}
