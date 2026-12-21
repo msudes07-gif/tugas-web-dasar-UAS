@@ -98,6 +98,19 @@ $page_title = $is_valid_page
     .row {
         margin-bottom: 16px;
     }
+
+    .tombol-simpan {
+        background-color: #d1e7dd !important;
+        color: #0f5132 !important;
+        border: 1px solid #badbcc !important;
+        transition: all 0.2s ease;
+    }
+
+    .tombol-simpan:hover {
+        background-color: #a3cfbb !important;
+        color: #0f5132 !important;
+        border-color: #75b798 !important;
+    }
     
     
 </style>
