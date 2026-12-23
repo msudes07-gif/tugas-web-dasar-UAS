@@ -6,14 +6,16 @@ include 'koneksi.php';
 $page = isset($_GET['page']) ? $_GET['page'] : 'home';
 
 // Daftar halaman yang diizinkan
-$halaman_allowed = ['home', 'tentang', 'kontak', '404'];
+$halaman_allowed = ['home', 'tentang', 'kontak', '404', 'tambah', 'show'];
 
 // Judul setiap halaman
 $titles = [
     'home'    => 'Home',
     'tentang' => 'Tentang',
     'kontak'  => 'Kontak',
-    '404'     => '404'
+    '404'     => '404',
+    'tambah'  => 'tambah',
+    'show'    => 'show'
 ];
 // Pemeriksaan halaman
 $is_valid_page = in_array($page, $halaman_allowed, true)
