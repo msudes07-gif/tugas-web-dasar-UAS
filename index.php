@@ -1,4 +1,3 @@
-
 <?php
 include 'koneksi.php';
 
@@ -6,7 +5,7 @@ include 'koneksi.php';
 $page = isset($_GET['page']) ? $_GET['page'] : 'home';
 
 // Daftar halaman yang diizinkan
-$halaman_allowed = ['home', 'tentang', 'kontak', '404', 'tambah', 'show', 'edit'];
+$halaman_allowed = ['home', 'tentang', 'kontak', '404', 'tambah', 'show', 'edit', 'hapus'];
 
 // Judul setiap halaman
 $titles = [
@@ -16,7 +15,8 @@ $titles = [
     '404'     => '404',
     'tambah'  => 'tambah',
     'show'    => 'show',
-    'edit'    => 'edit'
+    'edit'    => 'edit',
+    'hapus'   => 'hapus'
 ];
 // Pemeriksaan halaman
 $is_valid_page = in_array($page, $halaman_allowed, true)
