@@ -1,13 +1,8 @@
 <?php
 include 'koneksi.php';
-
-// pengecekan halaman yang diminta
 $page = isset($_GET['page']) ? $_GET['page'] : 'home';
-
-// Daftar halaman yang diizinkan
 $halaman_allowed = ['home', 'tentang', 'kontak', '404', 'tambah', 'show', 'edit', 'hapus'];
 
-// Judul setiap halaman
 $titles = [
     'home'    => 'Home',
     'tentang' => 'Tentang',
@@ -18,10 +13,9 @@ $titles = [
     'edit'    => 'edit',
     'hapus'   => 'hapus'
 ];
-// Pemeriksaan halaman
+
 $is_valid_page = in_array($page, $halaman_allowed, true)
     && file_exists("pages/$page.php");
-// meneentukan file konten
 if (!$is_valid_page) {
     http_response_code(404);
 }
@@ -39,98 +33,24 @@ $page_title = $is_valid_page
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?></title>
+
     <link href="pages/bootstrap-5.3.9-dist/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-<style>
-    
-    @media (max-height: 600px) {
-        header.navbar {
-            padding-top: 0.4rem !important;
-            padding-bottom: 0.4rem !important;
-        }
-        header .navbar-brand {
-            font-size: 1.25rem !important;
-        }
-        header span {
-            font-size: 0.85rem;
-        }
-        footer {
-            padding-top: 0.4rem !important;
-            padding-bottom: 0.4rem !important;
-            font-size: 0.8rem;
-            flex-shrink: 0;
-            min-height: 30px;
-        }
-    }
-    @media (max-height: 450px) {
-        header.navbar {
-            padding-top: 0.2rem !important;
-            padding-bottom: 0.2rem !important;
-        }
-        header .navbar-brand {
-            font-size: 1rem !important;
-        }
-        header span {
-            font-size: 0.75rem;
-        }
-        footer {
-            padding-top: 0.2rem !important;
-            padding-bottom: 0.2rem !important;
-            font-size: 0.7rem;
-            flex-shrink: 0;
-            min-height: 30px;
-        }
-    }
-    
-    .layout-utama {
-        padding-top: 6px !important;
-        padding-right: 6px !important;
-        padding-bottom: 47px !important;
-        padding-left: 6px !important;
-    }
-   
-    .layout-baris > * {
-        padding: 6px !important;
-    }
-    
-    .layout-baris {
-        margin-left: 0 !important;
-        margin-right: 0 !important;
-        margin-bottom: 16px;
-    }
-    
-    .row {
-        margin-bottom: 16px;
-    }
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css?v=3">
 
-    .tombol-simpan {
-        background-color: #d1e7dd !important;
-        color: #0f5132 !important;
-        border: 1px solid #badbcc !important;
-        transition: all 0.2s ease;
-    }
-
-    .tombol-simpan:hover {
-        background-color: #a3cfbb !important;
-        color: #0f5132 !important;
-        border-color: #75b798 !important;
-    }
-    
-    
-</style>
 </head>
 <body class="bg-light min-vh-100 d-flex flex-column">
-    <header class="navbar navbar-dark bg-success shadow-sm px-4 py-3">
+    <header class="navbar navbar-dark app-navbar shadow-sm px-4 py-3">
         <div class="d-flex align-items-center gap-3">
             
             <a href="index.php?page=home"
                class="navbar-brand fw-bold fs-3 mb-0">
-                Tugas UI
+                Tugas UAS
             </a>
         </div>
         
         <span class="text-white fw-semibold">
-            Website Dasar
+            Ini Hanya Website Dasar 
         </span>
     </header>
   
@@ -140,7 +60,7 @@ $page_title = $is_valid_page
             <aside class="offcanvas-lg offcanvas-start col-lg-2 bg-transparent border-0 p-0"
             tabindex="-1" id="menuSidebar">
                 
-                <div class="bg-success-subtle rounded-3 shadow-sm h-100 p-4">
+                <div class="sidebar-menu rounded-3 shadow-sm h-100 p-4">
                   
                     <div class="offcanvas-header d-lg-none">
                         <h5 class="offcanvas-title">
@@ -157,15 +77,15 @@ $page_title = $is_valid_page
                     <div class="offcanvas-body p-0">
                         <nav class="nav nav-pills flex-column gap-2">
                             <a href="index.php?page=home"
-                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'home' ? 'bg-success text-white' : 'text-success-emphasis'; ?>">
+                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'home' ? 'menu-aktif' : 'menu-tidak-aktif'; ?>">
                                 Home
                             </a>
                             <a href="index.php?page=tentang"
-                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'tentang' ? 'bg-success text-white' : 'text-success-emphasis'; ?>">
+                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'tentang' ? 'menu-aktif' : 'menu-tidak-aktif'; ?>">
                                 Tentang
                             </a>
                             <a href="index.php?page=kontak"
-                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'kontak' ? 'bg-success text-white' : 'text-success-emphasis'; ?>">
+                               class="nav-link fw-semibold <?= $is_valid_page && $page === 'kontak' ? 'menu-aktif' : 'menu-tidak-aktif'; ?>">
                                 Kontak
                             </a>
                         </nav>
@@ -174,7 +94,7 @@ $page_title = $is_valid_page
             </aside>
             
             <div class="col-auto d-lg-none pt-3 px-2">
-                <button class="btn btn-outline-success w-100"
+                <button class="btn btn-sidebar w-100"
                         type="button"
                         data-bs-toggle="offcanvas"
                         data-bs-target="#menuSidebar"

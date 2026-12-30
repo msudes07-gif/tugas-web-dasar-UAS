@@ -1,4 +1,3 @@
-/* Tombol Simpan dan Simpan Perubahan */
 .tombol-simpan {
     background-color: #d1e7dd;
     color: #0f5132;
@@ -6,9 +5,500 @@
     transition: all 0.2s ease;
 }
 
-/* Efek ketika kursor diarahkan */
 .tombol-simpan:hover {
     background-color: #a3cfbb;
     color: #0f5132;
     border-color: #75b798;
+}
+
+@media (max-height: 600px) {
+header.navbar {
+padding-top: 0.4rem !important;
+padding-bottom: 0.4rem !important;
+}
+header .navbar-brand {
+font-size: 1.25rem !important;
+}
+header span {
+font-size: 0.85rem;
+}
+footer {
+padding-top: 0.4rem !important;
+padding-bottom: 0.4rem !important;
+font-size: 0.8rem;
+flex-shrink: 0;
+min-height: 30px;
+}
+}
+@media (max-height: 450px) {
+header.navbar {
+    padding-top: 0.2rem !important;
+        padding-bottom: 0.2rem !important;
+}
+header .navbar-brand {
+font-size: 1rem !important;
+}
+header span {
+font-size: 0.75rem;
+}
+footer {
+padding-top: 0.2rem !important;
+padding-bottom: 0.2rem !important;
+font-size: 0.7rem;
+flex-shrink: 0;
+min-height: 30px;
+}
+}
+    
+.layout-utama {
+padding-top: 6px !important;
+padding-right: 6px !important;
+padding-bottom: 47px !important;
+padding-left: 6px !important;
+}
+.layout-baris > * {
+    padding: 6px !important;
+}
+    
+.layout-baris {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-bottom: 16px;
+}
+    
+.row {
+    margin-bottom: 16px;
+}
+
+.tombol-simpan {
+        background-color: #d1e7dd !important;
+        color: #0f5132 !important;
+        border: 1px solid #badbcc !important;
+        transition: all 0.2s ease;
+}
+
+.tombol-simpan:hover {
+    background-color: #a3cfbb !important;
+    color: #0f5132 !important;
+    border-color: #75b798 !important;
+}
+
+.app-navbar {
+background-color: #07552d !important;
+}
+.sidebar-menu {
+    background-color: #e0f0e5 !important;
+    }
+.home-hero {
+    background-color: #e0f0e5;
+    border: 1px solid #a8d9b5;
+}
+.home-hero-icon {
+    background-color: #07552d;
+}
+.home-title {
+    color: #07552d;
+}
+.home-subtitle {
+        color: #07552d;
+}
+.home-btn {
+ background-color: #07552d;
+    border-color: #07552d;
+    color: #ffffff;
+}
+
+.home-btn:hover {
+        background-color: #034020;
+        border-color: #034020;
+        color: #ffffff;
+}
+.home-table-header {
+        background-color: #07552d !important;
+}
+.home-edit-btn {
+    background-color: #07552d;
+    border-color: #07552d;
+    color: #ffffff;
+}
+
+.home-edit-btn:hover {
+    background-color: #034020;
+    border-color: #034020;
+    color: #ffffff;
+}
+.menu-aktif {
+        background-color: #07552d !important;
+        color: #ffffff !important;
+}
+
+.menu-tidak-aktif {
+    color: #07552d !important;
+    background-color: transparent !important;
+}
+
+.menu-tidak-aktif:hover {
+    background-color: #c9e5d2 !important;
+    color: #07552d !important;
+}
+.btn-sidebar {
+     color: #07552d;
+    border: 1px solid #07552d;
+}
+
+.btn-sidebar:hover {
+    background-color: #07552d;
+    color: #ffffff;
+}
+
+
+/* Tampilan halaman tentang */
+
+.about-page {
+    color: #123b28;
+}
+
+.about-hero {
+    background: linear-gradient(110deg, #d9f5df, #b8e8c5);
+    border: 1px solid #9bd9aa;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 {
+    color: #07552d;
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+.about-hero p {
+    color: #17452e;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.hero-icon {
+    font-size: 6rem;
+    text-align: center;
+}
+
+.about-card {
+    background: #ffffff;
+    border: 1px solid #a8d9b5;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0, 70, 30, 0.07);
+}
+
+.about-card-header {
+    background: #07552d;
+    color: white;
+    padding: 14px 20px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.about-card-body {
+    padding: 22px;
+}
+
+.about-card-body p {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.faculty-icon {
+    font-size: 5rem;
+    color: #08783d;
+}
+
+.faculty-info {
+    line-height: 2;
+}
+
+.mission-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mission-list li {
+    margin-bottom: 17px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.mission-list li i {
+    color: #07823e;
+    margin-right: 10px;
+}
+
+.vision-card {
+    background: linear-gradient(110deg, #d9f5df, #c0ebcc);
+    border: 1px solid #9bd9aa;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.vision-icon {
+    font-size: 4rem;
+    text-align: center;
+}
+
+.vision-card h4 {
+    color: #07552d;
+    font-weight: bold;
+}
+
+.btn-about {
+    background: #07552d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+}
+
+.btn-about:hover {
+    background: #034020;
+    color: white;
+}
+
+.vision-photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 2px solid #9bd9aa;
+    display: block;
+}
+
+.vision-card h4 {
+    color: #07552d;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.vision-card p {
+    color: #17452e;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.dekan-photo {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 2px solid #9bd9aa;
+    display: block;
+}
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 22px;
+    }
+
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-icon {
+        font-size: 4rem;
+        margin-top: 15px;
+    }
+
+    .vision-photo {
+        height: 220px;
+        margin-bottom: 10px;
+    }
+
+}
+
+/* Tampilan halaman kontak */
+
+.contact-page {
+    color: #123B28;
+}
+.contact-hero {
+    background: linear-gradient(110deg, #D9F5DF, #B8E8C5);
+    border: 1px solid #A5DDB5;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 2px 6px rgba(18, 59, 40, 0.06);
+}
+
+.contact-hero h1 {
+    color: #075B35;
+    font-size: 2rem;
+}
+
+.contact-hero p {
+    color: #263B32;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.contact-hero-icon {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: #087B4B;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    margin: auto;
+}
+
+.contact-hero-line {
+    width: 115px;
+    height: 6px;
+    background: #087B4B;
+    border-radius: 10px;
+}
+
+.contact-card {
+    border: 1px solid #B8E0C8;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(18, 59, 40, 0.07);
+}
+
+.contact-card-header {
+    background: #075B35;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 15px 20px;
+    border: none;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 0;
+}
+
+.contact-item-icon {
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+    background: #D9F5E4;
+    color: #075B35;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.contact-item h6 {
+    color: #123B28;
+}
+
+.contact-item p {
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+.contact-item hr {
+    border-color: #DCE8E0;
+}
+
+.contact-label {
+    display: inline-block;
+    background: #087B4B;
+    color: #FFFFFF;
+    padding: 6px 14px;
+    border-radius: 9px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.contact-card .form-label {
+    color: #123B28;
+    margin-bottom: 7px;
+}
+
+.contact-card .form-control,
+.contact-card .input-group-text {
+    border-color: #CBD5E1;
+    padding: 10px 13px;
+}
+
+.contact-card .input-group-text {
+    background: #F8FAFC;
+    color: #075B35;
+}
+
+.contact-card .form-control:focus {
+    border-color: #087B4B;
+    box-shadow: 0 0 0 0.2rem rgba(8, 123, 75, 0.12);
+}
+.contact-submit-btn {
+    background: #087B4B;
+    border-color: #087B4B;
+    font-weight: 700;
+    padding: 11px;
+}
+
+.contact-submit-btn:hover {
+    background: #075B35;
+    border-color: #075B35;
+}
+
+.contact-back-btn {
+    background: #087B4B;
+    border-color: #087B4B;
+    padding: 11px 22px;
+    font-weight: 700;
+}
+
+.contact-back-btn:hover {
+    background: #075B35;
+    border-color: #075B35;
+}
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        padding: 25px 18px;
+        text-align: center;
+    }
+
+    .contact-hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .contact-hero-line {
+        margin: 0 auto;
+    }
+
+    .contact-hero-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 35px;
+    }
+
+    .contact-item {
+        gap: 12px;
+    }
+
+    .contact-item-icon {
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+        font-size: 32px;
+    }
+
+    .contact-card .card-body {
+        padding: 18px !important;
+    }
+
 }

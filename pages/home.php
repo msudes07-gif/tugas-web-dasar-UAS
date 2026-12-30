@@ -1,24 +1,23 @@
-
 <?php
 /** @var mysqli $koneksi */
 $title = "SELAMAT DATANG DI HALAMAN UTAMA";
 ?>
 
-<section class="p-4 p-md-5 mb-4 bg-success-subtle border border-success-subtle rounded-4 shadow-sm">
+<section class="p-4 p-md-5 mb-4 home-hero rounded-4 shadow-sm">
     <div class="d-flex flex-column flex-md-row align-items-center gap-4">
         <!-- stiker orang -->
-        <div class="bg-success text-white rounded-circle p-3 fs-1 flex-shrink-0">
+        <div class="home-hero-icon text-white rounded-circle p-3 fs-1 flex-shrink-0">
             <span>👥</span>
         </div>
         <!-- ucapan sambutan -->
         <div class="text-center text-md-start">
-            <h1 class="text-success-emphasis fw-bold fs-2 mb-2">
+            <h1 class="home-title fw-bold fs-2 mb-2">
                 <?= $title; ?>
             </h1>
             <p class="text-dark fs-5 mb-2">
                 Belajarlah Dengan Sungguh-Sungguh, Biar Ga Dikira Hasil AI
             </p>
-            <p class="fw-semibold text-success mb-0">
+            <p class="home-subtitle fw-semibold mb-0">
                 HEHEHEHE
             </p>
         </div>
@@ -26,7 +25,7 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
 </section>
 <section aria-label="Fitur utama">
     <div class="mb-3">
-        <a href="pages/tambah.php" class="btn btn-success rounded-3 shadow-sm px-4 py-2 fw-semibold">
+        <a href="pages/tambah.php" class="btn home-btn rounded-3 shadow-sm px-4 py-2 fw-semibold">
             <span class="me-2">+</span>
             Tambah Data Mahasiswa
         </a>
@@ -40,9 +39,9 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
     <div class="table-responsive">
         <table class="table table-hover table-bordered align-middle mb-0 border-success-subtle">
             <tr>
-                <th class="bg-success text-white text-center py-3">Nama Depan</th>
-                <th class="bg-success text-white text-center py-3">Nama Belakang</th>
-                <th class="bg-success text-white py-3 text-center">Aksi</th>
+                <th class="home-table-header text-white text-center py-3">Nama Depan</th>
+                <th class="home-table-header text-white text-center py-3">Nama Belakang</th>
+                <th class="home-table-header text-white py-3 text-center">Aksi</th>
             </tr>
             <?php
             while ($row = mysqli_fetch_assoc($query)) {
@@ -65,7 +64,7 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
                             Show
                         </a>
                         <a href="index.php?page=edit&id=<?= $id; ?>"
-                           class="btn btn-success btn-sm rounded-3 px-3">
+                           class="btn home-edit-btn btn-sm rounded-3 px-3">
                             Edit
                         </a>                        
                         <a href="pages/hapus.php?id=<?= $id; ?>"
