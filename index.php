@@ -36,7 +36,7 @@ $page_title = $is_valid_page
 
     <link href="pages/bootstrap-5.3.9-dist/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=6">
 
 </head>
 <body class="bg-light min-vh-100 d-flex flex-column">
@@ -104,11 +104,10 @@ $page_title = $is_valid_page
             </div>
            
             <main class="col col-lg-10 p-0 d-flex">
-                <div class="bg-white rounded-3 shadow-sm p-4 w-100 flex-grow-1">
-                    <?php include($content_file); ?>
-
-                </div>
-            </main>
+    <div class="bg-white rounded-3 shadow-sm w-100 flex-grow-1 p-0">
+        <?php include($content_file); ?>
+    </div>
+</main>
         </div>
     </div>
     <footer class="bg-success-subtle border-top border-success-subtle text-center py-2 fixed-bottom">

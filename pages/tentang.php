@@ -4,7 +4,7 @@ $title = "SEDIKIT INFO TENTANG FAKULTAS TEKNIK";
 
 ?>
 
-<section class="container-fluid py-3 about-page">
+<section class="container-fluid px-3 px-md-4 py-3 about-page">
 
     
     <div class="about-hero">

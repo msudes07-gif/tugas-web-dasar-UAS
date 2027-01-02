@@ -67,11 +67,11 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
                            class="btn home-edit-btn btn-sm rounded-3 px-3">
                             Edit
                         </a>                        
-                        <a href="pages/hapus.php?id=<?= $id; ?>"
-                        class="btn btn-danger btn-sm rounded-3 px-3"
-                        onclick="return confirm('Yakin ingin menghapus data ini?')">
-                            Hapus
-                        </a>
+                        <button type="button"
+        class="btn btn-danger btn-sm rounded-3 px-3 btn-hapus-mahasiswa"
+        data-id="<?= $id; ?>">
+    Hapus
+</button>
                     </td>
                 </tr>
             <?php
@@ -80,3 +80,42 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
         </table>
     </div>
 </section>
+<script>
+document.addEventListener('click', async function(event) {
+    const tombol = event.target.closest('.btn-hapus-mahasiswa');
+
+    if (!tombol) return;
+
+    const id = tombol.dataset.id;
+
+    if (!confirm('Yakin Anda mau menghapus data ini?')) {
+        return;
+    }
+
+    tombol.disabled = true;
+
+    try {
+        const response = await fetch('pages/hapus.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ id: id })
+        });
+
+        const hasil = await response.json();
+
+        if (hasil.success) {
+            tombol.closest('tr').remove();
+        } else {
+            alert(hasil.message);
+            tombol.disabled = false;
+        }
+
+    } catch (error) {
+        alert('Terjadi kesalahan saat menghapus data.');
+        tombol.disabled = false;
+        console.error(error);
+    }
+});
+</script>

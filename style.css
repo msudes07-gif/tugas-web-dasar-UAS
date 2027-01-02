@@ -53,7 +53,7 @@ min-height: 30px;
 .layout-utama {
 padding-top: 6px !important;
 padding-right: 6px !important;
-padding-bottom: 47px !important;
+padding-bottom: 34px !important;
 padding-left: 6px !important;
 }
 .layout-baris > * {
@@ -85,7 +85,11 @@ padding-left: 6px !important;
 
 .app-navbar {
 background-color: #07552d !important;
+position: sticky;
+    top: 0;
+    z-index: 1030;
 }
+
 .sidebar-menu {
     background-color: #e0f0e5 !important;
     }
@@ -152,10 +156,14 @@ background-color: #07552d !important;
 }
 
 
-/* Tampilan halaman tentang */
+
+/* TAMPILAN HALAMAN TENTANG */
 
 .about-page {
     color: #123b28;
+}
+.about-page .row {
+    margin-bottom: 0;
 }
 
 .about-hero {
@@ -252,19 +260,29 @@ background-color: #07552d !important;
 .vision-card h4 {
     color: #07552d;
     font-weight: bold;
+    margin-bottom: 12px;
 }
 
-.btn-about {
-    background: #07552d;
-    color: white;
-    border: none;
+.vision-card p {
+    color: #17452e;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+/* TOMBOL KEMBALI KE HOME */
+
+.about-page .btn-about {
+    background-color: #07552d !important;
+    color: #ffffff !important;
+    border: 1px solid #07552d !important;
     border-radius: 8px;
     padding: 10px 22px;
+    transition: all 0.2s ease;
 }
 
-.btn-about:hover {
-    background: #034020;
-    color: white;
+.about-page .btn-about:hover {
+    background-color: #034020 !important;
+    color: #ffffff !important;
+    border-color: #034020 !important;
 }
 
 .vision-photo {
@@ -277,18 +295,6 @@ background-color: #07552d !important;
     display: block;
 }
 
-.vision-card h4 {
-    color: #07552d;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-.vision-card p {
-    color: #17452e;
-    font-size: 1rem;
-    line-height: 1.7;
-}
-
 .dekan-photo {
     width: 100%;
     height: 220px;
@@ -298,32 +304,107 @@ background-color: #07552d !important;
     border: 2px solid #9bd9aa;
     display: block;
 }
-@media (max-width: 768px) {
+
+
+/* RESPONSIVE HALAMAN TENTANG */
+
+@media (min-width: 992px) {
+
+    .about-page {
+        padding-bottom: 70px !important;
+    }
 
     .about-hero {
-        padding: 22px;
+        padding: 15px 22px;
+        margin-bottom: 12px;
     }
 
     .about-hero h1 {
-        font-size: 2rem;
+        font-size: 2.2rem;
     }
 
-    .hero-icon {
-        font-size: 4rem;
-        margin-top: 15px;
+    .about-card {
+        height: auto;
+    }
+
+    .dekan-photo {
+        height: 150px;
+    }
+
+    .vision-card {
+        padding: 14px;
+        margin-top: 12px;
     }
 
     .vision-photo {
-        height: 220px;
-        margin-bottom: 10px;
+        height: 135px;
+    }
+}
+
+@media (max-width: 991.98px) {
+
+    .about-card {
+        height: auto;
     }
 
+    .dekan-photo {
+        height: 200px;
+    }
+
+    .vision-photo {
+        height: 200px;
+    }
+
+    .vision-card {
+        padding: 15px;
+    }
 }
+
+@media (max-width: 575.98px) {
+
+    .about-page {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .about-hero {
+        padding: 20px 14px;
+    }
+
+    .about-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .dekan-photo {
+        max-width: 320px;
+        margin: 0 auto 15px;
+    }
+
+    .vision-photo {
+        margin-bottom: 12px;
+    }
+}
+
+
 
 /* Tampilan halaman kontak */
 
 .contact-page {
     color: #123B28;
+}
+.contact-page {
+    color: #123B28;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.contact-page > .row {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
 }
 .contact-hero {
     background: linear-gradient(110deg, #D9F5DF, #B8E8C5);
